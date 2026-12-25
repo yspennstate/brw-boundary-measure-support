@@ -1,5 +1,7 @@
 # Support of the limiting boundary measure of branching random walk
 
+Zenodo: [doi:10.5281/zenodo.24070250](https://doi.org/10.5281/zenodo.24070250) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the computations for the following result. Let B be a supercritical branching random walk on a transient irreducible Markov chain, with an offspring law satisfying the L log L condition. Candellero and Hutchcroft (*On the boundary at infinity for branching random walk*, Electron. Commun. Probab. 28 (2023)) proved that m^{-n} B_n converges almost surely to a random measure W on the Martin boundary, and asked in their Problem 4.2 for conditions under which the support of W coincides almost surely with the set of accumulation points of B.
