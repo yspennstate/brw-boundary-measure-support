@@ -1,5 +1,7 @@
 # Support of the limiting boundary measure of branching random walk
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24070250](https://doi.org/10.5281/zenodo.24070250) (all versions).
 
 Yitzchak Shmalo
